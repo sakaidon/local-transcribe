@@ -1,0 +1,40 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables (keep .env.sample tracked as a template)
+.env
+.env.*
+!.env.sample
+
+# Runtime artifacts
+outputs/
+uploads/
+.gradio/
+
+# Media samples (do not commit user data)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+.claude/
